@@ -13,7 +13,15 @@
 | B04 | Oak Fence    | BUILDING | GATE     |
 
 
-TOOLS_TERRAIN 
+# ==========================================
+# CLEAR INVENTORY
+# ==========================================
+/clear @p
+
+
+# ==========================================
+# TOOLS_TERRAIN
+# ==========================================
 /give @p iron_axe
 /give @p iron_shovel
 /give @p grass_block
@@ -21,13 +29,15 @@ TOOLS_TERRAIN
 /give @p gravel
 /give @p golden_carrot
 
-TOOLS_BUILDING
+
+# ==========================================
+# TOOLS_BUILDING
+# ==========================================
 /give @p oak_planks
 /give @p iron_block
 /give @p brick_block
 /give @p dark_oak_fence
 /give @p glass
-
 
 
 
