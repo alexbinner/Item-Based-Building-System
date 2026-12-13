@@ -33,11 +33,11 @@
 ## ==========================================
 ## TOOLS_BUILDING
 ## ==========================================
-/give @p oak_planks
-/give @p iron_block
-/give @p brick_block
-/give @p dark_oak_fence
-/give @p glass
+/give @p oak_planks  
+/give @p iron_block  
+/give @p brick_block  
+/give @p dark_oak_fence  
+/give @p glass  
 
 
 
