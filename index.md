@@ -22,26 +22,31 @@
 ## ==========================================
 ## TOOLS_TERRAIN
 ## ==========================================
-/give @p iron_axe  
-/give @p iron_shovel  
-/give @p grass_block  
-/give @p stone_bricks  
-/give @p gravel  
-/give @p golden_carrot  
+1. Clear the Area – Remove trees, plants and unwanted blocks.
+2. Flatten the Ground – Level the terrain.
+3. Dig Holes – Create holes and pits.
+4. Dig Tunnels – Create underground passages and connections.
+5. Shape the Terrain – Create canyons, valleys and trenches.
   
 
 ## ==========================================
 ## TOOLS_BUILDING
 ## ==========================================
-/give @p oak_planks  
-/give @p iron_block  
-/give @p brick_block  
-/give @p dark_oak_fence  
-/give @p glass  
+stone_sword  => build ground
+stone_shovel => clear terrain
+stone_pickaxe => build wall
+stone_axe => cover holes
+stone_hoe => mark areas
 
+/give @p stone_sword
+/give @p stone_shovel
+/give @p stone_pickaxe
+/give @p stone_axe
+/give @p stone_hoe
 
-
-
+## ==========================================
+## BUILDINGS
+## ==========================================
 
 
 
