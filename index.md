@@ -1,18 +1,3 @@
-## 1. Unsere Systemstruktur
-
-| ID  | Item         | Category | Function |
-|-----|--------------|----------|----------|
-| T01 | Shovel       | TERRAIN  | CLEAR    |
-| T02 | Grass Block  | TERRAIN  | FILL     |
-| T03 | Stone Bricks | TERRAIN  | WALL     |
-| T04 | Gravel       | TERRAIN  | ROAD     |
-| T05 | Golden Carrot| TERRAIN  | MARK     |
-| B01 | Oak Planks   | BUILDING | HOUSE    |
-| B02 | Iron Block   | BUILDING | TANK     |
-| B03 | Brick Block  | BUILDING | TOWER    |
-| B04 | Oak Fence    | BUILDING | GATE     |
-
-
 ## ==========================================
 ## CLEAR INVENTORY
 ## ==========================================
@@ -21,26 +6,26 @@
 ## ==========================================
 ## TOOLS_TERRAIN (IRON)
 ## ==========================================
-1. iron_sword  => Clear the Area – Remove trees, plants and unwanted blocks.
-2. iron_shovel => Flatten the Ground – Level the terrain.
-3. iron_pickaxe => Dig Holes – Create holes and pits.
-4. iron_axe => Dig Tunnels – Create underground passages and connections.
-5. iron_hoe => Shape the Terrain – Create canyons, valleys and trenches.
+1. 鉄の剣 → 障害物を取り除く
+2. 鉄のシャベル → 地面を平らにする
+3. 鉄のツルハシ → 穴を掘る
+4. 鉄の斧 → トンネルを掘る
+5. 鉄のクワ → 地形を整える
 
-/give @p stone_sword  
-/give @p stone_shovel  
-/give @p stone_pickaxe  
-/give @p stone_axe  
-/give @p stone_hoe  
+/give @p iron_sword  
+/give @p iron_shovel  
+/give @p iron_pickaxe  
+/give @p iron_axe  
+/give @p iron_hoe  
 
 ## ==========================================
 ## TOOLS_BUILDING (STONE)
 ## ==========================================
-stone_sword  => build ground  
-stone_shovel => clear terrain  
-stone_pickaxe => build wall  
-stone_axe => cover holes  
-stone_hoe => mark areas  
+1. 石の剣 → 塔
+2. 石のシャベル → 道路
+3. 石のツルハシ → コンテナ
+4. 石の斧 → 縦穴
+5. 石のクワ → 壁 
 
 /give @p stone_sword  
 /give @p stone_shovel  
