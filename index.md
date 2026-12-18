@@ -19,6 +19,17 @@
 /give @p iron_hoe  
 
 ## ==========================================
+## Door
+## ==========================================
+/give @a redstone
+/give @a redstone_torch
+/give @a sticky_piston
+/give @a iron_block
+/give @a stone_pressure_plate
+/give @a quartz_slab
+/give @a repeater
+
+## ==========================================
 ## TOOLS_BUILDING (STONE)
 ## ==========================================
 1. 石の剣 → 塔
