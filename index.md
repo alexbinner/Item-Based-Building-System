@@ -18,36 +18,40 @@
 ## ==========================================
 /clear @p
 
+## ==========================================
+## TOOLS_TERRAIN (IRON)
+## ==========================================
+1. iron_sword  => Clear the Area – Remove trees, plants and unwanted blocks.
+2. iron_shovel => Flatten the Ground – Level the terrain.
+3. iron_pickaxe => Dig Holes – Create holes and pits.
+4. iron_axe => Dig Tunnels – Create underground passages and connections.
+5. iron_hoe => Shape the Terrain – Create canyons, valleys and trenches.
+
+/give @p stone_sword  
+/give @p stone_shovel  
+/give @p stone_pickaxe  
+/give @p stone_axe  
+/give @p stone_hoe  
 
 ## ==========================================
-## TOOLS_TERRAIN
+## TOOLS_BUILDING (STONE)
 ## ==========================================
-1. Clear the Area – Remove trees, plants and unwanted blocks.
-2. Flatten the Ground – Level the terrain.
-3. Dig Holes – Create holes and pits.
-4. Dig Tunnels – Create underground passages and connections.
-5. Shape the Terrain – Create canyons, valleys and trenches.
-  
+stone_sword  => build ground  
+stone_shovel => clear terrain  
+stone_pickaxe => build wall  
+stone_axe => cover holes  
+stone_hoe => mark areas  
 
-## ==========================================
-## TOOLS_BUILDING
-## ==========================================
-stone_sword  => build ground
-stone_shovel => clear terrain
-stone_pickaxe => build wall
-stone_axe => cover holes
-stone_hoe => mark areas
-
-/give @p stone_sword
-/give @p stone_shovel
-/give @p stone_pickaxe
-/give @p stone_axe
-/give @p stone_hoe
+/give @p stone_sword  
+/give @p stone_shovel  
+/give @p stone_pickaxe  
+/give @p stone_axe  
+/give @p stone_hoe  
 
 ## ==========================================
 ## BUILDINGS
 ## ==========================================
-
+Here you start building towers, boxes, fences, wall
 
 
 
